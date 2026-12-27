@@ -1,0 +1,18 @@
+*{box-sizing:border-box;margin:0;user-select:none;-webkit-user-select:none}
+body{background:#0b2a1c;color:#fff;font-family:system-ui,sans-serif;overflow:hidden;touch-action:none}
+canvas{position:fixed;inset:0}
+[hidden]{display:none!important}
+#hud{position:fixed;top:6px;left:8px;right:8px;display:flex;gap:10px;align-items:center;z-index:2;font-size:13px;text-shadow:0 1px 3px #000}
+#score,#clock{background:#111c;padding:5px 9px;border-radius:4px}
+#pause{margin-left:auto}
+#msg{position:fixed;top:30%;width:100%;text-align:center;font:900 36px system-ui;z-index:2;pointer-events:none;text-shadow:0 2px 6px #000}
+button,select{font:700 14px system-ui;padding:9px 14px;border:0;border-radius:6px;background:#fff;color:#0b2a1c}
+#joy{position:fixed;left:24px;bottom:24px;width:130px;height:130px;border-radius:50%;background:#fff3;border:2px solid #fff8;z-index:2}
+#joy i{position:absolute;left:38px;top:38px;width:50px;height:50px;border-radius:50%;background:#fffc}
+#btns{position:fixed;right:10px;bottom:10px;display:grid;grid-template-columns:repeat(3,64px);gap:7px;z-index:2}
+#btns button{width:64px;height:54px;padding:0;font-size:11px;border-radius:27px;background:#fffb}
+#btns button.on{background:#ffd23f;transform:scale(.92)}
+#menu{position:fixed;inset:0;overflow:auto;touch-action:pan-y;background:#0b2a1c;padding:16px;z-index:3;text-align:center}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+.card{flex:1;min-width:200px;max-width:300px;padding:10px;border-top:8px solid;background:#fff1;text-align:left;font-size:12px;line-height:1.5}
+.card.sel{background:#fff3;outline:3px solid #ffd23f}
